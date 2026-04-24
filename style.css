@@ -1,0 +1,39 @@
+body {
+    background-color: #0a0a0c;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.game-container {
+    text-align: center;
+}
+
+.ui {
+    margin-bottom: 20px;
+}
+
+h1 {
+    letter-spacing: 5px;
+    color: #f7ff00;
+    text-shadow: 0 0 10px rgba(247, 255, 0, 0.5);
+    margin: 0;
+}
+
+.score-board {
+    font-size: 1.5rem;
+    margin-top: 5px;
+    color: #00ffcc;
+}
+
+canvas {
+    border: 4px solid #1a1a2e;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    background-color: #000;
+}
