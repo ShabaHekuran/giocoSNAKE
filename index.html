@@ -2,18 +2,17 @@
 <html lang="it">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pac-Man Modern Edition</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Pac-Man JavaScript</title>
+    <style>
+        body { background-color: #111; color: white; text-align: center; font-family: sans-serif; }
+        canvas { border: 4px solid #1a1a40; display: block; margin: 20px auto; }
+    </style>
 </head>
 <body>
-    <div class="game-container">
-        <div class="ui">
-            <h1>PAC-MAN</h1>
-            <div class="score-board">Score: <span id="score">0</span></div>
-        </div>
-        <canvas id="gameCanvas"></canvas>
-    </div>
-    <script src="script.js"></script>
+    <h1>Punteggio: <span id="score">0</span></h1>
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- IMPORTANTE: type="module" permette di usare gli import -->
+    <script type="module" src="main.js"></script>
 </body>
 </html>
